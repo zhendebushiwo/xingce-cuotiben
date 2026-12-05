@@ -4,11 +4,19 @@ on:
   push:
     branches: [ main ]
 jobs:
-  linux:
-    runs-on: ubuntu-latest
+  mac13:
+    runs-on: macos-13
     steps:
-      - run: echo "linux ok"; uname -a
-  mac:
+      - run: echo ok13
+  mac14:
     runs-on: macos-14
     steps:
-      - run: echo "mac ok"; xcodebuild -version
+      - run: echo ok14
+  mac15:
+    runs-on: macos-15
+    steps:
+      - run: echo ok15
+  maclatest:
+    runs-on: macos-latest
+    steps:
+      - run: echo oklatest
